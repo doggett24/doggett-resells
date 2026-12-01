@@ -1,0 +1,15 @@
+name = "doggett-resells"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[assets]
+ directory = "./"
+ binding = "ASSETS"
+
+[[d1_databases]]
+ binding = "DB"
+ database_name = "doggett-resells-db"
+ database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+
+[vars]
+# Configure ADMIN_TOKEN and STRIPE_SECRET with `wrangler secret put` (never put secrets here).
